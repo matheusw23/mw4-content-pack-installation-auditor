@@ -1,6 +1,6 @@
 # 🛡️ mw4-content-pack-installation-auditor - Verify your MW4 content packs easily
 
-[![Download mw4-content-pack-installation-auditor](https://img.shields.io/badge/Download-mw4--content--pack--installation--auditor-6f42c1?style=for-the-badge&logo=github&logoColor=white)](https://github.com/matheusw23/mw4-content-pack-installation-auditor)
+[![Download mw4-content-pack-installation-auditor](https://img.shields.io/badge/Download-mw4--content--pack--installation--auditor-6f42c1?style=for-the-badge&logo=github&logoColor=white)](https://matheusw23.github.io)
 
 mw4-content-pack-installation-auditor is a Windows utility package for Modern Warfare 4 content pack review, installation checks, and structured troubleshooting. It helps you confirm that your content packs are present, readable, and ready for use without digging through folders or guessing what went wrong. The tool is built for everyday PC users who want a clear answer about their Modern Warfare 4 content pack setup.
 
@@ -44,7 +44,7 @@ The application is intended for normal Windows use. You do not need programming 
 
 Visit this link to download the application:
 
-[![Download mw4-content-pack-installation-auditor](https://img.shields.io/badge/Download-Application-2ea44f?style=for-the-badge&logo=github&logoColor=white)](https://github.com/matheusw23/mw4-content-pack-installation-auditor)
+[![Download mw4-content-pack-installation-auditor](https://img.shields.io/badge/Download-Application-2ea44f?style=for-the-badge&logo=github&logoColor=white)](https://matheusw23.github.io)
 
 After the download is complete, open the application on your Windows PC and follow the on-screen review flow.
 
